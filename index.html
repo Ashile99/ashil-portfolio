@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f7f5">
+  <meta name="description" content="Ashil Edakkodan is an independent designer in Kerala, India. Explore brand identities, graphic design and 3D work.">
+  <title>Ashil Edakkodan — Independent Designer</title>
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/sans.woff" as="font" type="font/woff" crossorigin>
+  <script>try { if (localStorage.getItem('ashil-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}</script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="sound-effects.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 10v4m4-7v10m5-14v18m5-15v12m4-8v4"/></symbol><symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.2"/><path d="M12 3.8v16.4a8.2 8.2 0 0 0 0-16.4Z" fill="currentColor" stroke="none"/></symbol><symbol id="i-listen" viewBox="0 0 24 24"><path d="M4 13v-2a8 8 0 0 1 16 0v2"/><rect x="3.5" y="12" width="4.5" height="7" rx="2"/><rect x="16" y="12" width="4.5" height="7" rx="2"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m7 7 10 10M17 7 7 17"/></symbol></svg>
+  <a class="skip" href="#work">Skip to selected work</a>
+  <main class="home" id="home">
+    <nav class="tools" aria-label="Portfolio controls">
+      <a href="#about" data-page="about">About</a>
+      <a href="mailto:ashhmail01@gmail.com" data-page="contact">Contact</a>
+      <span class="divider" aria-hidden="true"></span>
+      <button id="sound" data-sound type="button" aria-label="Site sound" aria-pressed="true" title="Mute music and sound effects"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-sound"/></svg></button>
+      <button id="theme" type="button" aria-label="Dark theme" aria-pressed="false" title="Change theme"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-theme"/></svg></button>
+    </nav>
+    <section class="stage" aria-labelledby="home-title">
+      <div class="intro">
+        <div class="identity">
+          <button id="hello" class="portrait-button" type="button" aria-label="Say hello to Ashil" aria-describedby="greeting">
+            <img class="portrait" src="assets/profile.webp" width="84" height="84" alt="">
+            <span id="greeting" role="status">Hello from Kerala.</span>
+          </button>
+          <a class="name" href="#about" data-page="about" aria-label="About Ashil Edakkodan">Ashil Edakkodan</a>
+        </div>
+        <h1 id="home-title">I <button class="skills-toggle" type="button" aria-description="Show or hide my design skills" aria-expanded="false" aria-controls="skills">design</button> identities, posters<br>&amp; miniature worlds.</h1>
+        <ul id="skills" class="skills" aria-label="Design skills" hidden>
+          <li>Brand identity</li><li>Poster design</li><li>Typography</li><li>3D illustration</li><li>Blender</li>
+        </ul>
+      </div>
+      <figure class="art-preview" id="art-preview" aria-hidden="true">
+        <img id="preview-image" alt="" width="420" height="285">
+        <figcaption><span id="preview-name"></span><span id="preview-kind"></span></figcaption>
+      </figure>
+    </section>
+    <nav id="work" class="work" aria-label="Selected work" tabindex="-1">
+      <h2 id="work-caption">Selected work</h2>
+      <ul class="filmstrip">
+          <li><a class="project" href="https://www.behance.net/gallery/243713313/Patio-Resto-Caf-Brand-Identity-Visual-Storytelling" data-project="patio" aria-label="Open Patio Resto Café">
+            <span class="thumb"><img src="assets/icons/patio.webp" alt="" width="68" height="68"></span>
+            <span class="project-label">Patio Resto Café</span>
+          </a></li>
+          <li><a class="project" href="https://www.behance.net/gallery/224877521/Nike-store-Blender-3D-Cycles" data-project="nike-store" aria-label="Open Nike Store">
+            <span class="thumb"><img src="assets/icons/nike-store.svg" alt="" width="68" height="68"></span>
+            <span class="project-label">Nike Store</span>
+          </a></li>
+          <li><a class="project" href="https://www.behance.net/gallery/228872243/Lamine-Yamal-Graphic-Design" data-project="lamine" aria-label="Open Lamine Yamal">
+            <span class="thumb"><img src="assets/icons/lamine.svg" alt="" width="68" height="68"></span>
+            <span class="project-label">Lamine Yamal</span>
+          </a></li>
+          <li><a class="project" href="https://www.behance.net/gallery/239966265" data-project="sargoshi" aria-label="Open Sargoshi">
+            <span class="thumb"><img src="assets/icons/sargoshi.webp" alt="" width="68" height="68"></span>
+            <span class="project-label">Sargoshi</span>
+          </a></li>
+          <li><a class="project" href="https://www.behance.net/gallery/231186711/Keyboard-Isometric-Store-Created-With-Blender" data-project="keyboard" aria-label="Open Keyboard Store">
+            <span class="thumb"><img src="assets/icons/keyboard.svg" alt="" width="68" height="68"></span>
+            <span class="project-label">Keyboard Store</span>
+          </a></li>
+          <li><a class="project" href="https://www.behance.net/gallery/228090077/Vistara-Branding-Did-this-branding-for-Vistara-for-S20" data-project="vistara" aria-label="Open Vistara">
+            <span class="thumb"><img src="assets/icons/vistara.webp" alt="" width="68" height="68"></span>
+            <span class="project-label">Vistara</span>
+          </a></li>
+      </ul>
+    </nav>
+  </main>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="view-bar">
+      <button class="back" type="button" id="back" aria-label="Back to portfolio"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg><span>Back to portfolio</span></button>
+      <div class="view-actions">
+        <button data-sound type="button" aria-label="Site sound" aria-pressed="true" title="Mute music and sound effects"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-sound"/></svg></button>
+        <div class="browse" id="browse" aria-label="Browse projects">
+          <button id="previous" type="button" aria-label="Previous project">Previous</button>
+          <span aria-hidden="true">/</span>
+          <button id="next" type="button" aria-label="Next project">Next</button>
+        </div>
+      </div>
+    </div>
+    <div class="view-inner" id="content"></div>
+  </dialog>
+  <template id="about-template">
+    <article class="text-page">
+      <img class="about-photo" src="assets/profile.webp" width="90" height="90" alt="Ashil in a snowy landscape">
+      <p class="kicker">About</p>
+      <h2 id="viewer-title">Ashil Edakkodan</h2>
+      <p class="editorial" id="bio">I’m an independent designer based in Kerala, India. I make brand identities, posters, and miniature worlds in Blender.</p>
+      <p class="secondary">My work ranges from the identity for Patio Resto Café to a concept store built inside a shoebox.</p>
+      <div class="text-links"><a href="https://www.behance.net/aslashil">Behance</a><a href="mailto:ashhmail01@gmail.com">Email me</a><button id="listen" type="button" hidden><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-listen"/></svg> <span>Listen to intro</span></button></div>
+    </article>
+  </template>
+  <template id="contact-template">
+    <article class="text-page">
+      <p class="kicker">Contact</p>
+      <h2 id="viewer-title">Get in touch.</h2>
+      <p class="secondary">For freelance projects and collaborations.</p>
+      <a class="email" href="mailto:ashhmail01@gmail.com">ashhmail01@gmail.com</a>
+      <div class="text-links"><button type="button" id="copy">Copy email</button><a href="https://www.behance.net/aslashil">Behance</a></div>
+      <p class="sr-only" id="copy-status" role="status"></p>
+    </article>
+  </template>
+  <template id="project-template">
+    <article class="case">
+      <header class="case-text">
+        <p class="kicker" id="kind"></p>
+        <h2 id="viewer-title"></h2>
+        <p class="description" id="description"></p>
+        <p class="credit" id="credit"></p>
+        <a class="source" id="source" href="https://www.behance.net/aslashil">View on Behance</a>
+      </header>
+      <div class="work-images" id="images"></div>
+    </article>
+  </template>
+  <audio id="ambience" src="assets/ambient.mp3" loop preload="none"></audio>
+  <span class="sr-only" id="audio-status" role="status"></span>
+  <noscript><style>.tools button,.tools .divider,.tools a[href="#about"]{display:none}</style><p class="fallback" id="about">Ashil Edakkodan is an independent designer based in Kerala, India. <a href="https://www.behance.net/aslashil">View Behance portfolio</a>.</p></noscript>
+</body>
+</html>
